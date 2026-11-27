@@ -1,8 +1,5 @@
 #include <iostream>
 
-
-
-
 int main(){
     char *grades = NULL;
     std:: cout << "Enter The Number Of Students\n";
