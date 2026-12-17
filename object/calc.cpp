@@ -80,7 +80,7 @@ int main(){
         calc.x = inpx;
         calc.y = inpy;
         std::cout<<calc.calculate()<<std::endl;       
-        
+
     }
     return 0;
 };

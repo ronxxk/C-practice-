@@ -11,6 +11,8 @@ int main()
     Pad playerPad;
     Ball ball;
     Computer computer;
+    int score1 = 0;
+    int score2 = 0;
 
     while (window.isOpen())
     {
@@ -24,7 +26,7 @@ int main()
 
         if (!outOfBounds) 
         {
-            ball.moveball(window, playerPad.getBounds(), computer.getBounds());
+            ball.moveball(window, playerPad.getBounds(), computer.getBounds(), score1, score2);
             playerPad.movePaddle(window);
             computer.movePaddle(window);
 
@@ -36,8 +38,9 @@ int main()
             window.display();        
         }
         else 
-        {
-            window.close();
+        {   
+            
+            main();
         }
     }
 
